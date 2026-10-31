@@ -1,0 +1,69 @@
+{
+  "source": "https://transformice.fandom.com/api.php?action=parse&page=Shop/Fur&prop=text&format=json",
+  "checked_at": "2026-10-21T13:23:20.088210+00:00",
+  "documented_furs": 337,
+  "matched_catalog_furs": 333,
+  "without_documented_badge": [
+    10,
+    16,
+    33,
+    35,
+    37,
+    42,
+    45,
+    51,
+    66,
+    75,
+    118,
+    168,
+    169,
+    174,
+    181,
+    182,
+    194,
+    195,
+    202,
+    211,
+    212,
+    224,
+    230,
+    231,
+    232,
+    242,
+    257,
+    263,
+    284,
+    287,
+    288,
+    294,
+    306,
+    313,
+    337,
+    345,
+    353,
+    354,
+    363,
+    364,
+    375,
+    500,
+    502
+  ],
+  "changes": [
+    {
+      "fur": 2,
+      "before": null,
+      "badge": 4
+    },
+    {
+      "fur": 378,
+      "before": null,
+      "badge": 542
+    },
+    {
+      "fur": 379,
+      "before": null,
+      "badge": 543
+    }
+  ],
+  "applied": true
+}

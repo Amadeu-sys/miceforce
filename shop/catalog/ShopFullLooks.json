@@ -1,0 +1,26 @@
+{
+  "1": {
+    "date": "2026-04-19",
+    "discount": 0,
+    "freeCustoms": [
+    ],
+    "image": 2,
+    "look": "502;317,0,0,0,0,0,0,0,0,0,0,0",
+    "name": "Status 1 Test",
+    "noCustoms": [
+    ],
+    "status": 1
+  },
+  "3": {
+    "date": "2026-04-20",
+    "discount": 0,
+    "freeCustoms": [
+    ],
+    "image": 0,
+    "look": "78;0,78,0,0,0,0,0,0,0,0,0,0",
+    "name": "Status 3 Test",
+    "noCustoms": [
+    ],
+    "status": 3
+  }
+}

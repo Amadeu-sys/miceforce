@@ -1,0 +1,3590 @@
+{
+  "version": 948,
+  "method": "Revisión estática y pruebas técnicas limitadas; pendiente no significa que falle. Los filtros no conceden permisos.",
+  "entries": [
+    {
+      "name": "admin",
+      "group": "otros",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Desconecta las conexiones de tu propia IP; no concede permisos de administrador.",
+      "status": "revisar",
+      "detail": "Desconecta tu IP. El nombre no describe una concesión de rango.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "ajuda",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Muestra la ayuda traducida de los comandos modulares. Alias de /help.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/komutlar/help.java"
+    },
+    {
+      "name": "ayshe",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Entrega el título MiceForce <3.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/komutlar/ayshe.java"
+    },
+    {
+      "name": "bf",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Añade o retira a un jugador de tu lista de mejores amigos.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/komutlar/bf.java"
+    },
+    {
+      "name": "bom123",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Alterna la bandera interna global bom.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "bootcamp",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Entra en una sala recomendada de Bootcamp.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "color",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Cambia el color de tu ratón según sus restricciones.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/komutlar/color.java"
+    },
+    {
+      "name": "commands",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Lista comandos por nivel, equipo y estado; admite páginas y consulta por nombre.",
+      "status": "tecnico",
+      "detail": "Comprobados catálogo, filtros de priv 1 a 10, páginas y renderizado; no ejecuta otros comandos.",
+      "source": "src/main/java/main/mfserver/main/CommandsHelp.java"
+    },
+    {
+      "name": "crown",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Activa o desactiva tu visualización de la corona; puede requerir cambio de ronda.",
+      "status": "tecnico",
+      "detail": "Probados selección con un jugador local, serialización 948 y recurso local; falta confirmar dentro del cliente.",
+      "source": "src/main/java/main/mfserver/komutlar/crown.java"
+    },
+    {
+      "name": "darklordmode",
+      "group": "otros",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Nombre autorizado; el rango por sí solo no basta",
+      "description": "Alterna un modo interno especial y entrega consumibles; exige un nombre autorizado.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "debugmode",
+      "group": "otros",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Solo la cuenta literal idke; no depende de priv",
+      "description": "Alterna la depuración y las mediciones internas; exige el nombre literal idke.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "defilante",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Entra en una sala recomendada de Defilante.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "deltitle",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Retira de tu cuenta un título de evento: /deltitle identificador.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "die",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Mata a tu ratón en la ronda actual; algunos módulos Lua lo bloquean. Alias de /kill.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "editeur",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Abre el editor de mapas y entra en tu sala de edición.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "election",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Abre la información o votación del sistema de alcalde.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "emoticon",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Selecciona un emoji permanente sobre tu ratón: /emoticon 1–53. /emoticon 0 lo quita; /emoticon lista muestra la numeración.",
+      "status": "tecnico",
+      "detail": "Probados los 53 paquetes e imágenes, guardado y recarga en MongoDB temporal, retirada, sincronización y visibilidad. Falta confirmar la altura en una partida real.",
+      "source": "src/main/java/main/mfserver/komutlar/emoticon.java"
+    },
+    {
+      "name": "etiket",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Configura o retira el tag que aparece junto a tu nombre. Alias de /tag.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/komutlar/etiket.java"
+    },
+    {
+      "name": "feladat",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Abre la interfaz de tareas y muestra su progreso. Alias de /task.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/komutlar/task.java"
+    },
+    {
+      "name": "funcorp",
+      "group": "funcorp",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [
+        "funcorp"
+      ],
+      "permission": "Priv 1–10: lista; priv 10 o Funcorp + sala Funcorp: efectos",
+      "description": "Gestiona efectos Funcorp; con argumentos exige equipo autorizado y sala Funcorp.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "geç",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Vota para saltar una ronda o vídeo; exige dos jugadores, espera y sala compatible. Alias de /skip.",
+      "status": "revisar",
+      "detail": "El aviso intermedio comprueba que no votaste después de añadir tu voto. No sirve con un jugador.",
+      "source": "src/main/java/main/mfserver/komutlar/skip.java"
+    },
+    {
+      "name": "glory",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Entrega iconos del evento Glory e intenta reproducir su música.",
+      "status": "pendiente",
+      "detail": "Depende del servicio musical externo antiguo; su disponibilidad y reproducción no se han verificado.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "görev",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Abre la interfaz de tareas y muestra su progreso. Alias de /task.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/komutlar/task.java"
+    },
+    {
+      "name": "help",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Muestra la ayuda traducida de los comandos modulares.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/komutlar/help.java"
+    },
+    {
+      "name": "inv",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Invita a un jugador a la casa de tu tribu si tienes permiso para invitar.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "invkick",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Expulsa de la casa de tribu a un invitado que no pertenece a la tribu.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "isimrenk",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Cambia el color de tu nombre según sus restricciones.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/komutlar/isimrenk.java"
+    },
+    {
+      "name": "karma",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10: propio; priv >=2: otra cuenta",
+      "description": "Muestra tu karma; priv 2 permite consultar el de otro jugador.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/komutlar/karma.java"
+    },
+    {
+      "name": "kill",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Mata a tu ratón en la ronda actual; algunos módulos Lua lo bloquean.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "kinderfest",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Marcador de un evento antiguo; no ejecuta ninguna acción.",
+      "status": "inactivo",
+      "detail": "El cuerpo solo contiene break.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "leave_tribe",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Abandona tu tribu y actualiza tu pertenencia.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "look",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Muestra el código de tu apariencia actual.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "lsmap",
+      "group": "mapcrew",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [
+        "mapcrew"
+      ],
+      "permission": "Priv 1–10: propios; priv >=5 o Mapcrew: otros autores",
+      "description": "Lista mapas propios; con permisos adicionales permite buscar por autor.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "mapcrew",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Lista los miembros Mapcrew conectados.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/komutlar/mapcrew.java"
+    },
+    {
+      "name": "mjj",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Acceso interno a variantes de sala a partir de la sala anterior o del nombre indicado.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "mod",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Lista los moderadores conectados.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/komutlar/mod.java"
+    },
+    {
+      "name": "mort",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Mata a tu ratón en la ronda actual; algunos módulos Lua lo bloquean. Alias de /kill.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "mulodrome",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Inicia un mulodrome como dueño de una sala privada compatible; mínimo dos jugadores.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "mymaps",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Lista los mapas publicados a tu nombre.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "onlyme",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Alterna la opción interna onlyme de tu conexión.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "perfil",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Abre el perfil de un jugador: /profile nombre. Alias de /profile.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "ping",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10: propio; restricciones adicionales al consultar a otros",
+      "description": "Muestra tu ping; moderación puede consultar a otro jugador.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/komutlar/ping.java"
+    },
+    {
+      "name": "pink",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Alterna el efecto interno pink de tu conexión.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "prayforamazon",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Entrega el título del antiguo evento Amazon y muestra su enlace.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "pride2019",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Entrega títulos y consumibles del antiguo evento Pride.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "profil",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Abre el perfil de un jugador: /profile nombre. Alias de /profile.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "profile",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Abre el perfil de un jugador: /profile nombre.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "pw",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Pone o quita contraseña a tu sala privada, con reglas de dueño y módulos.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "racing",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Entra en una sala recomendada de Racing.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "rare",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Alterna títulos raros cuando tienes más de 100 títulos.",
+      "status": "revisar",
+      "detail": "Falta break al final; puede continuar en /lsroom al proporcionar argumentos.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "reboot",
+      "group": "otros",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Nombre autorizado; el rango por sí solo no basta",
+      "description": "Programa el reinicio del servidor; exige un nombre autorizado.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "records",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10: propios; priv >=4: otro jugador o mapa",
+      "description": "Consulta tus récords; priv 4 puede consultar jugadores o mapas.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "ref",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10: propios; priv >=5: otra cuenta",
+      "description": "Muestra tus referidos; moderación puede consultar los de otro jugador.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/komutlar/ref.java"
+    },
+    {
+      "name": "refs",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10: propios; priv >=5: otra cuenta",
+      "description": "Muestra tus referidos; moderación puede consultar los de otro jugador. Alias de /ref.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/komutlar/ref.java"
+    },
+    {
+      "name": "resetinventory",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Vacía tu inventario de consumibles y actualiza la interfaz.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "resetoutfits",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Borra tus atuendos guardados.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "resetshop",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Abre la confirmación para reiniciar monedas y atuendos de tu cuenta.",
+      "status": "revisar",
+      "detail": "Usa una confirmación antigua y puede reiniciar datos propios; requiere prueba de compatibilidad 948.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "resettotem",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Reinicia tu tótem en el editor y vuelve a cargar la ronda.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "room",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Entra en una sala desde el cliente: /room nombre.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "Cliente Flash 948"
+    },
+    {
+      "name": "saltar",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Vota para saltar una ronda o vídeo; exige dos jugadores, espera y sala compatible. Alias de /skip.",
+      "status": "revisar",
+      "detail": "El aviso intermedio comprueba que no votaste después de añadir tu voto. No sirve con un jugador.",
+      "source": "src/main/java/main/mfserver/komutlar/skip.java"
+    },
+    {
+      "name": "santa",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Intenta reproducir música de Navidad y otorgar su título.",
+      "status": "pendiente",
+      "detail": "Depende del servicio musical externo antiguo; su disponibilidad y reproducción no se han verificado.",
+      "source": "src/main/java/main/mfserver/komutlar/santa.java"
+    },
+    {
+      "name": "sarcină",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Abre la interfaz de tareas y muestra su progreso. Alias de /task.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/komutlar/task.java"
+    },
+    {
+      "name": "sauvertotem",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Guarda el tótem editado y sale del editor; requiere 500 rescates.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "selfie",
+      "group": "otros",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Nombre autorizado; el rango por sí solo no basta",
+      "description": "Ejecuta el emote interno 12; requiere un nombre autorizado.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "sentinel",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Lista los miembros Sentinel conectados.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/komutlar/sentinel.java"
+    },
+    {
+      "name": "settings",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Activa o desactiva tus ajustes adicionales del juego.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/komutlar/settings.java"
+    },
+    {
+      "name": "showTINFO",
+      "group": "otros",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Diagnóstico del temporizador de la ronda; su nombre de registro contiene mayúsculas.",
+      "status": "inactivo",
+      "detail": "La entrada se convierte a minúsculas, pero el case contiene mayúsculas.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "silence2",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Activa o desactiva tu modo de mensajes privados con respuesta automática opcional.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "skip",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Vota para saltar una ronda o vídeo; exige dos jugadores, espera y sala compatible.",
+      "status": "revisar",
+      "detail": "El aviso intermedio comprueba que no votaste después de añadir tu voto. No sirve con un jugador.",
+      "source": "src/main/java/main/mfserver/komutlar/skip.java"
+    },
+    {
+      "name": "survey3",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Envía el cierre/resultado básico de la encuesta al cliente.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "survivor",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Entra en una sala recomendada de Survivor.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "tag",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Configura o retira el tag que aparece junto a tu nombre.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/komutlar/etiket.java"
+    },
+    {
+      "name": "tarea",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Abre la interfaz de tareas y muestra su progreso. Alias de /task.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/komutlar/task.java"
+    },
+    {
+      "name": "tarefa",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Abre la interfaz de tareas y muestra su progreso. Alias de /task.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/komutlar/task.java"
+    },
+    {
+      "name": "task",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Abre la interfaz de tareas y muestra su progreso.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/komutlar/task.java"
+    },
+    {
+      "name": "the10s",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Entrega el título del evento histórico The 10s.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "title",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Lista tus títulos o equipa el indicado: /title [identificador].",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "titles",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Recalcula los títulos obtenidos por estadísticas.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "titre",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Lista tus títulos o equipa el indicado: /title [identificador]. Alias de /title.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "totem",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Abre el editor de tótem; requiere al menos 500 rescates.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "tribe",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Muestra información de tu tribu o de la tribu de un jugador.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "tribename",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Cambia el nombre de tu tribu si tienes permiso de líder.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "tâche",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Abre la interfaz de tareas y muestra su progreso. Alias de /task.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/komutlar/task.java"
+    },
+    {
+      "name": "vanilla",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Entra en una sala recomendada de Vanilla.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "votekick",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Pretendía abrir una votación para expulsar a un jugador.",
+      "status": "inactivo",
+      "detail": "Retorna inmediatamente por if (true) return; la votación no se ejecuta.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "voteskip",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Vota para saltar una ronda o vídeo; exige dos jugadores, espera y sala compatible. Alias de /skip.",
+      "status": "revisar",
+      "detail": "El aviso intermedio comprueba que no votaste después de añadir tu voto. No sirve con un jugador.",
+      "source": "src/main/java/main/mfserver/komutlar/skip.java"
+    },
+    {
+      "name": "white",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Alterna el efecto interno white e intenta reproducir su música.",
+      "status": "pendiente",
+      "detail": "Depende del servicio musical externo antiguo; su disponibilidad y reproducción no se han verificado.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "wowitsnotacommand",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Muestra la mascota interna con identificador 25.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "yardım",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Muestra la ayuda traducida de los comandos modulares. Alias de /help.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/komutlar/help.java"
+    },
+    {
+      "name": "zadanie",
+      "group": "jugador",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 1–10",
+      "description": "Abre la interfaz de tareas y muestra su progreso. Alias de /task.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/komutlar/task.java"
+    },
+    {
+      "name": "casier",
+      "group": "helper",
+      "ranks": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 2–10",
+      "description": "Consulta el historial de sanciones de un jugador o IP.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "fixlog",
+      "group": "helper",
+      "ranks": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 2–10",
+      "description": "Relaciona sanciones con tus nombres anteriores y después muestra el registro.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "hide",
+      "group": "helper",
+      "ranks": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 2–10",
+      "description": "Alterna tu estado oculto y actualiza la representación de tu ratón.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "iban",
+      "group": "helper",
+      "ranks": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 2–10",
+      "description": "Variante de arbitraje del bloqueo de jugadores.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "ibanhack",
+      "group": "helper",
+      "ranks": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 2–10",
+      "description": "Variante de arbitraje del bloqueo por trampas.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "imute",
+      "group": "helper",
+      "ranks": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 2–10",
+      "description": "Aplica el silencio de la variante de arbitraje a uno o más jugadores.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "log",
+      "group": "helper",
+      "ranks": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 2–10",
+      "description": "Consulta registros de sanciones, opcionalmente por nombre o IP.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "warn",
+      "group": "helper",
+      "ranks": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 2–10",
+      "description": "Envía a un jugador una advertencia basada en las reglas registradas.",
+      "status": "pendiente",
+      "detail": "Requiere jugador conectado y reglas/índice de texto en la base de advertencias.",
+      "source": "src/main/java/main/mfserver/komutlar/warn.java"
+    },
+    {
+      "name": "whosync",
+      "group": "helper",
+      "ranks": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 2–10",
+      "description": "Muestra quién sincroniza la física de tu sala.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "yaptirim",
+      "group": "helper",
+      "ranks": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 2–10",
+      "description": "Consulta el historial de sanciones de un jugador o IP. Alias de /casier.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "_clear",
+      "group": "trial",
+      "ranks": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 4–10",
+      "description": "Limpia visualmente el chat de tu sala enviando líneas vacías.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "agiltest",
+      "group": "trial",
+      "ranks": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 4–10",
+      "description": "Alterna el modo de prueba de mapas Ágil.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "ban",
+      "group": "trial",
+      "ranks": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 4–10",
+      "description": "Bloquea jugadores indicando nombres, duración y motivo.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "bancafe",
+      "group": "trial",
+      "ranks": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 4–10",
+      "description": "Bloquea la participación de los jugadores indicados en Café.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "banhack",
+      "group": "trial",
+      "ranks": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 4–10",
+      "description": "Sanciona por trampas usando la variante de bloqueo por hack.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "cafelog",
+      "group": "trial",
+      "ranks": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 4–10",
+      "description": "Consulta las últimas publicaciones de Café de un jugador.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "ch",
+      "group": "trial",
+      "ranks": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 4–10; excepción: permiso de casa de tribu",
+      "description": "Fuerza el próximo chamán de la sala; también admite permisos de casa de tribu.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "chatlog",
+      "group": "trial",
+      "ranks": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 4–10",
+      "description": "Consulta el historial de chat de un jugador.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "find",
+      "group": "trial",
+      "ranks": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 4–10",
+      "description": "Busca jugadores conectados por parte de nombre o dirección IP.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "hidsm",
+      "group": "trial",
+      "ranks": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 4–10",
+      "description": "Muestra identificadores de los registros internos del bot de la sala.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "ip",
+      "group": "trial",
+      "ranks": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 4–10",
+      "description": "Busca jugadores conectados por parte de nombre o dirección IP. Alias de /find.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "join",
+      "group": "trial",
+      "ranks": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 4–10",
+      "description": "Entra en una sala o sigue a un jugador con las reglas de moderación.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "levetest",
+      "group": "trial",
+      "ranks": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 4–10",
+      "description": "Alterna el modo de prueba de mapas Leve.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "logcon",
+      "group": "trial",
+      "ranks": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 4–10",
+      "description": "Consulta el historial SQL de conexiones de un jugador o IP.",
+      "status": "error",
+      "detail": "La consulta usa log.login y el esquema SQL log no existe en esta instalación.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "logip",
+      "group": "trial",
+      "ranks": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 4–10",
+      "description": "Consulta el historial SQL de direcciones y conexiones.",
+      "status": "error",
+      "detail": "La consulta usa el esquema SQL log, ausente en esta instalación.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "lsc",
+      "group": "trial",
+      "ranks": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 4–10",
+      "description": "Muestra cantidades de jugadores conectados por comunidad.",
+      "status": "error",
+      "detail": "Falta break y continúa ejecutando /_clear; también limpia el chat.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "lsi",
+      "group": "trial",
+      "ranks": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 4–10",
+      "description": "Muestra cantidades de jugadores conectados por ubicación.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "move",
+      "group": "trial",
+      "ranks": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 4–10",
+      "description": "Traslada a los jugadores de tu sala a otra sala.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "movep",
+      "group": "trial",
+      "ranks": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 4–10",
+      "description": "Traslada grupos de jugadores seleccionados por un patrón de nombre.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "mp3",
+      "group": "trial",
+      "ranks": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 4–10",
+      "description": "Intenta reproducir un enlace musical mediante el servicio externo antiguo.",
+      "status": "pendiente",
+      "detail": "Depende del servicio musical externo antiguo; su disponibilidad y reproducción no se han verificado.",
+      "source": "src/main/java/main/mfserver/komutlar/mp3.java"
+    },
+    {
+      "name": "music",
+      "group": "trial",
+      "ranks": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 4–10",
+      "description": "Gestiona la reproducción de vídeos en la sala/casa de tribu compatible.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/komutlar/music.java"
+    },
+    {
+      "name": "musique",
+      "group": "trial",
+      "ranks": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 4–10",
+      "description": "Gestiona la reproducción de vídeos en la sala/casa de tribu compatible. Alias de /music.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/komutlar/music.java"
+    },
+    {
+      "name": "mute",
+      "group": "trial",
+      "ranks": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 4–10",
+      "description": "Silencia jugadores indicando nombres, duración y motivo.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "ninja",
+      "group": "trial",
+      "ranks": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 4–10",
+      "description": "Entra en una sala o sigue a un jugador ocultando tu presencia.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "np",
+      "group": "mapcrew",
+      "ranks": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [
+        "mapcrew",
+        "funcorp"
+      ],
+      "permission": "Priv 4–10 o equipo mapcrew, funcorp; excepción: permiso de casa de tribu",
+      "description": "Carga un mapa en la sala según permisos de moderación, Mapcrew, tribu o Funcorp.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "npa",
+      "group": "mapcrew",
+      "ranks": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [
+        "mapcrew",
+        "funcorp"
+      ],
+      "permission": "Priv 4–10 o equipo mapcrew, funcorp; excepción: permiso de casa de tribu",
+      "description": "Carga un mapa controlando su orientación: /npa mapa 0 o 1.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "npp",
+      "group": "mapcrew",
+      "ranks": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [
+        "mapcrew",
+        "funcorp"
+      ],
+      "permission": "Priv 4–10 o equipo mapcrew, funcorp; excepción: permiso de casa de tribu",
+      "description": "Programa la carga del mapa indicado para la siguiente ronda.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "showips",
+      "group": "trial",
+      "ranks": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 4–10",
+      "description": "Activa o desactiva la vigilancia de direcciones IP.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "showreports",
+      "group": "trial",
+      "ranks": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 4–10",
+      "description": "Activa o desactiva la recepción de reportes de jugadores.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "tengri",
+      "group": "trial",
+      "ranks": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 4–10",
+      "description": "Activa la reproducción/prueba interna Tengri en tu sala privada compatible.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "time",
+      "group": "trial",
+      "ranks": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 4–10",
+      "description": "Cambia el tiempo restante de la ronda: /time segundos.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "velocity",
+      "group": "trial",
+      "ranks": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 4–10",
+      "description": "Activa la vigilancia de velocidad de los jugadores indicados.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "watch_pw",
+      "group": "trial",
+      "ranks": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 4–10",
+      "description": "Activa o desactiva la vigilancia de contraseñas de sala.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "watchips",
+      "group": "trial",
+      "ranks": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 4–10",
+      "description": "Activa o desactiva la vigilancia de direcciones IP. Alias de /showips.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "watertest",
+      "group": "trial",
+      "ranks": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 4–10",
+      "description": "Alterna el modo de prueba de agua oculta.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "allchat",
+      "group": "mod",
+      "ranks": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 5–10",
+      "description": "Activa durante diez minutos la observación de chat entre salas.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "allping",
+      "group": "mod",
+      "ranks": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 5–10",
+      "description": "Activa durante diez minutos la observación de ping de los jugadores indicados.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "banchat",
+      "group": "mod",
+      "ranks": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 5–10",
+      "description": "Bloquea el chat de un jugador en una comunidad.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "cc",
+      "group": "mod",
+      "ranks": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 5–10",
+      "description": "Cambia la comunidad/idioma de un jugador y lo traslada: /cc nombre comunidad.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "closeroom",
+      "group": "mod",
+      "ranks": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 5–10",
+      "description": "Cierra una sala y traslada a sus jugadores a Village.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "deleterecords",
+      "group": "mod",
+      "ranks": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 5–10",
+      "description": "Elimina todos los récords asociados a un jugador: /deleterecords nombre.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "forceskip",
+      "group": "mod",
+      "ranks": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 5–10",
+      "description": "Salta el vídeo actual de una sala de música.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "funor",
+      "group": "funcorp",
+      "ranks": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [
+        "funcorp"
+      ],
+      "permission": "Priv 5–10 o equipo funcorp",
+      "description": "Alterna el comportamiento original de Funcorp para tu conexión.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "ipban",
+      "group": "mod",
+      "ranks": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 5–10",
+      "description": "Bloquea IP o conexiones de los jugadores indicados; algunas variantes exigen priv 9.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "kick",
+      "group": "mod",
+      "ranks": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 5–10",
+      "description": "Desconecta las conexiones de la IP del jugador indicado.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "logpacket",
+      "group": "mod",
+      "ranks": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 5–10",
+      "description": "Activa durante un minuto la observación de paquetes de los jugadores de la sala.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "ls",
+      "group": "mod",
+      "ranks": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 5–10",
+      "description": "Lista salas conectadas y su número de jugadores; admite filtro por nombre.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "lsperm",
+      "group": "mapcrew",
+      "ranks": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [
+        "mapcrew"
+      ],
+      "permission": "Priv 5–10 o equipo mapcrew",
+      "description": "Lista mapas con una categoría/permiso concreto.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "lsroom",
+      "group": "mod",
+      "ranks": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 5–10",
+      "description": "Lista jugadores, IP y estado de una sala concreta.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "lstaff",
+      "group": "mod",
+      "ranks": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 5–10",
+      "description": "Lista el personal conectado, agrupado por comunidad y rango.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "muteips",
+      "group": "mod",
+      "ranks": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 5–10",
+      "description": "Añade una dirección o identificador a la lista de IP silenciadas.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "re",
+      "group": "mod",
+      "ranks": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 5–10",
+      "description": "Revive en su sala a un jugador conectado.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "roomlimit",
+      "group": "funcorp",
+      "ranks": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [
+        "funcorp"
+      ],
+      "permission": "Priv 5–10 o equipo funcorp",
+      "description": "Cambia la capacidad máxima de una sala no oficial.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "save",
+      "group": "mod",
+      "ranks": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 5–10",
+      "description": "Recarga el catálogo y solicita guardar a todos los jugadores conectados.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "an",
+      "group": "coadmin",
+      "ranks": [
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 9–10",
+      "description": "Envía un anuncio global en pantalla.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "bantribe",
+      "group": "coadmin",
+      "ranks": [
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 9–10",
+      "description": "Sanciona la tribu del jugador indicado.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "smc",
+      "group": "coadmin",
+      "ranks": [
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 9–10",
+      "description": "Envía un anuncio a tu comunidad.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "topsecret",
+      "group": "coadmin",
+      "ranks": [
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 9–10",
+      "description": "Alterna tu modo de personal secreto.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "unbanip",
+      "group": "coadmin",
+      "ranks": [
+        9,
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 9–10",
+      "description": "Retira el bloqueo de una dirección IP y sus cachés.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "carpan",
+      "group": "admin",
+      "ranks": [
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 10 exacto",
+      "description": "Cambia el multiplicador global de recompensas: /carpan número.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "clearipban",
+      "group": "admin",
+      "ranks": [
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 10 exacto",
+      "description": "Borra todos los bloqueos de IP de la base de datos.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "delrecord",
+      "group": "admin",
+      "ranks": [
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 10 exacto",
+      "description": "Retira récords de un jugador, opcionalmente de un mapa concreto.",
+      "status": "revisar",
+      "detail": "Sin mapa usa updateOne: solo modifica un documento de récords, no todos. /deleterecords recorre todos.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "deltag",
+      "group": "admin",
+      "ranks": [
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 10 exacto",
+      "description": "Quita el tag de un jugador conectado o guardado.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "deneme",
+      "group": "admin",
+      "ranks": [
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 10–10",
+      "description": "Comando de ensayo con un bloque vacío; no realiza ninguna acción.",
+      "status": "inactivo",
+      "detail": "El único bloque de acción está vacío.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "ems",
+      "group": "admin",
+      "ranks": [
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 10 exacto",
+      "description": "Envía el anuncio global de comienzo de evento, con minutos opcionales.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "enableevent",
+      "group": "admin",
+      "ranks": [
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 10 exacto",
+      "description": "Activa o desactiva la rotación del primer sistema de eventos.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "enableevent2",
+      "group": "admin",
+      "ranks": [
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 10 exacto",
+      "description": "Activa o desactiva el segundo sistema de eventos.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "fashion",
+      "group": "fashion",
+      "ranks": [
+        10
+      ],
+      "teams": [
+        "fashion"
+      ],
+      "permission": "Priv 10 exacto o equipo fashion",
+      "description": "Consulta, añade o retira looks de Fashion: /fashion show, add o del.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "fca",
+      "group": "funcorp",
+      "ranks": [
+        10
+      ],
+      "teams": [
+        "funcorp"
+      ],
+      "permission": "Priv 10 exacto o equipo funcorp",
+      "description": "Anuncia la sala Funcorp a los jugadores de su comunidad.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "fcr",
+      "group": "funcorp",
+      "ranks": [
+        10
+      ],
+      "teams": [
+        "funcorp"
+      ],
+      "permission": "Priv 10 exacto o equipo funcorp",
+      "description": "Activa o desactiva Funcorp en la sala; al activarlo deshabilita las estadísticas.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "fms",
+      "group": "funcorp",
+      "ranks": [
+        10
+      ],
+      "teams": [
+        "funcorp"
+      ],
+      "permission": "Priv 10 exacto o equipo funcorp",
+      "description": "Envía un mensaje especial a los jugadores de la sala Funcorp.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "force_event",
+      "group": "admin",
+      "ranks": [
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 10 exacto",
+      "description": "Solicita el evento especial para la próxima ronda de la sala.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "ilerle",
+      "group": "admin",
+      "ranks": [
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 10 exacto",
+      "description": "Añade progreso a una tarea: /ilerle identificador cantidad.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "isbot",
+      "group": "admin",
+      "ranks": [
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 10 exacto",
+      "description": "Alterna el bot interno de la sala y muestra su estado.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "module",
+      "group": "funcorp",
+      "ranks": [
+        10
+      ],
+      "teams": [
+        "funcorp"
+      ],
+      "permission": "Priv 10 exacto o equipo funcorp",
+      "description": "Carga o detiene un módulo/evento Lua: /module nombre o /module stop.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "moveip",
+      "group": "admin",
+      "ranks": [
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 10 exacto",
+      "description": "Cambia de comunidad a los jugadores de un país indicado.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "p<permiso>",
+      "group": "mapcrew",
+      "ranks": [
+        10
+      ],
+      "teams": [
+        "mapcrew"
+      ],
+      "permission": "Priv 10 exacto o equipo mapcrew",
+      "description": "Cambia el permiso/categoría del mapa actual; exige administrador o Mapcrew.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "Command.java: patrón dinámico"
+    },
+    {
+      "name": "survey",
+      "group": "admin",
+      "ranks": [
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 10–10",
+      "description": "Muestra la encuesta administrativa que ya tengas cargada.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "survey2",
+      "group": "admin",
+      "ranks": [
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 10–10",
+      "description": "Muestra la encuesta cargada conservando su identificador.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "survey_prize",
+      "group": "admin",
+      "ranks": [
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 10–10",
+      "description": "Reparte un premio a quienes respondieron correctamente a la encuesta cargada.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    },
+    {
+      "name": "xp",
+      "group": "admin",
+      "ranks": [
+        10
+      ],
+      "teams": [],
+      "permission": "Priv 10 exacto",
+      "description": "Concede experiencia mediante los parámetros internos de giveExp.",
+      "status": "pendiente",
+      "detail": "Implementado y revisado en código; no ejecutado en una partida de esta versión.",
+      "source": "src/main/java/main/mfserver/main/Command.java"
+    }
+  ]
+}

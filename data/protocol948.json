@@ -1,0 +1,12 @@
+{
+  "version": 948,
+  "key": "WKLUx",
+  "loginKeys": [],
+  "packetKeys": [9,29,23,44,36,55,1,37,53,1,103,88,114,80,66,78,119,125,96,104],
+  "referenceAuthKey": 25561439,
+  "swfLoginXorMaskUnsigned": 2690890412,
+  "swfSha256": "9CBBABF71D2FF080E6F8FED246D02EEDF6B1D77F6AA0D2B91B8D1A93CDE333B1",
+  "client": "D:/Miceforce/protocol948/Transformice-948-local.swf",
+  "log": "D:/Miceforce/logs/protocol948.log",
+  "status": "Initial migration: handshake and plaintext login adapter tested synthetically; room, shop and other packets require 948 audit"
+}

@@ -1,0 +1,181 @@
+otros	admin	Priv 1–10	Desconecta las conexiones de tu propia IP; no concede permisos de administrador.	revisar	Desconecta tu IP. El nombre no describe una concesión de rango.
+jugador	ajuda	Priv 1–10	Muestra la ayuda traducida de los comandos modulares. Alias de /help.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+jugador	ayshe	Priv 1–10	Entrega el título MiceForce <3.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+jugador	bf	Priv 1–10	Añade o retira a un jugador de tu lista de mejores amigos.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+jugador	bom123	Priv 1–10	Alterna la bandera interna global bom.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+jugador	bootcamp	Priv 1–10	Entra en una sala recomendada de Bootcamp.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+jugador	color	Priv 1–10	Cambia el color de tu ratón según sus restricciones.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+jugador	commands	Priv 1–10	Lista comandos por nivel, equipo y estado; admite páginas y consulta por nombre.	tecnico	Comprobados catálogo, filtros de priv 1 a 10, páginas y renderizado; no ejecuta otros comandos.
+jugador	crown	Priv 1–10	Activa o desactiva tu visualización de la corona; puede requerir cambio de ronda.	tecnico	Probados selección con un jugador local, serialización 948 y recurso local; falta confirmar dentro del cliente.
+otros	darklordmode	Nombre autorizado; el rango por sí solo no basta	Alterna un modo interno especial y entrega consumibles; exige un nombre autorizado.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+otros	debugmode	Solo la cuenta literal idke; no depende de priv	Alterna la depuración y las mediciones internas; exige el nombre literal idke.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+jugador	defilante	Priv 1–10	Entra en una sala recomendada de Defilante.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+jugador	deltitle	Priv 1–10	Retira de tu cuenta un título de evento: /deltitle identificador.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+jugador	die	Priv 1–10	Mata a tu ratón en la ronda actual; algunos módulos Lua lo bloquean. Alias de /kill.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+jugador	editeur	Priv 1–10	Abre el editor de mapas y entra en tu sala de edición.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+jugador	election	Priv 1–10	Abre la información o votación del sistema de alcalde.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+jugador	emoticon	Priv 1–10	Selecciona un emoji permanente sobre tu ratón: /emoticon 1–53. /emoticon 0 lo quita; /emoticon lista muestra la numeración.	tecnico	Probados los 53 paquetes e imágenes, guardado y recarga en MongoDB temporal, retirada, sincronización y visibilidad. Falta confirmar la altura en una partida real.
+jugador	etiket	Priv 1–10	Configura o retira el tag que aparece junto a tu nombre. Alias de /tag.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+jugador	feladat	Priv 1–10	Abre la interfaz de tareas y muestra su progreso. Alias de /task.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+funcorp	funcorp	Priv 1–10: lista; priv 10 o Funcorp + sala Funcorp: efectos	Gestiona efectos Funcorp; con argumentos exige equipo autorizado y sala Funcorp.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+jugador	geç	Priv 1–10	Vota para saltar una ronda o vídeo; exige dos jugadores, espera y sala compatible. Alias de /skip.	revisar	El aviso intermedio comprueba que no votaste después de añadir tu voto. No sirve con un jugador.
+jugador	glory	Priv 1–10	Entrega iconos del evento Glory e intenta reproducir su música.	pendiente	Depende del servicio musical externo antiguo; su disponibilidad y reproducción no se han verificado.
+jugador	görev	Priv 1–10	Abre la interfaz de tareas y muestra su progreso. Alias de /task.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+jugador	help	Priv 1–10	Muestra la ayuda traducida de los comandos modulares.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+jugador	inv	Priv 1–10	Invita a un jugador a la casa de tu tribu si tienes permiso para invitar.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+jugador	invkick	Priv 1–10	Expulsa de la casa de tribu a un invitado que no pertenece a la tribu.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+jugador	isimrenk	Priv 1–10	Cambia el color de tu nombre según sus restricciones.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+jugador	karma	Priv 1–10: propio; priv >=2: otra cuenta	Muestra tu karma; priv 2 permite consultar el de otro jugador.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+jugador	kill	Priv 1–10	Mata a tu ratón en la ronda actual; algunos módulos Lua lo bloquean.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+jugador	kinderfest	Priv 1–10	Marcador de un evento antiguo; no ejecuta ninguna acción.	inactivo	El cuerpo solo contiene break.
+jugador	leave_tribe	Priv 1–10	Abandona tu tribu y actualiza tu pertenencia.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+jugador	look	Priv 1–10	Muestra el código de tu apariencia actual.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+mapcrew	lsmap	Priv 1–10: propios; priv >=5 o Mapcrew: otros autores	Lista mapas propios; con permisos adicionales permite buscar por autor.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+jugador	mapcrew	Priv 1–10	Lista los miembros Mapcrew conectados.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+jugador	mjj	Priv 1–10	Acceso interno a variantes de sala a partir de la sala anterior o del nombre indicado.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+jugador	mod	Priv 1–10	Lista los moderadores conectados.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+jugador	mort	Priv 1–10	Mata a tu ratón en la ronda actual; algunos módulos Lua lo bloquean. Alias de /kill.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+jugador	mulodrome	Priv 1–10	Inicia un mulodrome como dueño de una sala privada compatible; mínimo dos jugadores.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+jugador	mymaps	Priv 1–10	Lista los mapas publicados a tu nombre.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+jugador	onlyme	Priv 1–10	Alterna la opción interna onlyme de tu conexión.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+jugador	perfil	Priv 1–10	Abre el perfil de un jugador: /profile nombre. Alias de /profile.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+jugador	ping	Priv 1–10: propio; restricciones adicionales al consultar a otros	Muestra tu ping; moderación puede consultar a otro jugador.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+jugador	pink	Priv 1–10	Alterna el efecto interno pink de tu conexión.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+jugador	prayforamazon	Priv 1–10	Entrega el título del antiguo evento Amazon y muestra su enlace.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+jugador	pride2019	Priv 1–10	Entrega títulos y consumibles del antiguo evento Pride.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+jugador	profil	Priv 1–10	Abre el perfil de un jugador: /profile nombre. Alias de /profile.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+jugador	profile	Priv 1–10	Abre el perfil de un jugador: /profile nombre.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+jugador	pw	Priv 1–10	Pone o quita contraseña a tu sala privada, con reglas de dueño y módulos.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+jugador	racing	Priv 1–10	Entra en una sala recomendada de Racing.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+jugador	rare	Priv 1–10	Alterna títulos raros cuando tienes más de 100 títulos.	revisar	Falta break al final; puede continuar en /lsroom al proporcionar argumentos.
+otros	reboot	Nombre autorizado; el rango por sí solo no basta	Programa el reinicio del servidor; exige un nombre autorizado.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+jugador	records	Priv 1–10: propios; priv >=4: otro jugador o mapa	Consulta tus récords; priv 4 puede consultar jugadores o mapas.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+jugador	ref	Priv 1–10: propios; priv >=5: otra cuenta	Muestra tus referidos; moderación puede consultar los de otro jugador.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+jugador	refs	Priv 1–10: propios; priv >=5: otra cuenta	Muestra tus referidos; moderación puede consultar los de otro jugador. Alias de /ref.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+jugador	resetinventory	Priv 1–10	Vacía tu inventario de consumibles y actualiza la interfaz.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+jugador	resetoutfits	Priv 1–10	Borra tus atuendos guardados.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+jugador	resetshop	Priv 1–10	Abre la confirmación para reiniciar monedas y atuendos de tu cuenta.	revisar	Usa una confirmación antigua y puede reiniciar datos propios; requiere prueba de compatibilidad 948.
+jugador	resettotem	Priv 1–10	Reinicia tu tótem en el editor y vuelve a cargar la ronda.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+jugador	room	Priv 1–10	Entra en una sala desde el cliente: /room nombre.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+jugador	saltar	Priv 1–10	Vota para saltar una ronda o vídeo; exige dos jugadores, espera y sala compatible. Alias de /skip.	revisar	El aviso intermedio comprueba que no votaste después de añadir tu voto. No sirve con un jugador.
+jugador	santa	Priv 1–10	Intenta reproducir música de Navidad y otorgar su título.	pendiente	Depende del servicio musical externo antiguo; su disponibilidad y reproducción no se han verificado.
+jugador	sarcină	Priv 1–10	Abre la interfaz de tareas y muestra su progreso. Alias de /task.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+jugador	sauvertotem	Priv 1–10	Guarda el tótem editado y sale del editor; requiere 500 rescates.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+otros	selfie	Nombre autorizado; el rango por sí solo no basta	Ejecuta el emote interno 12; requiere un nombre autorizado.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+jugador	sentinel	Priv 1–10	Lista los miembros Sentinel conectados.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+jugador	settings	Priv 1–10	Activa o desactiva tus ajustes adicionales del juego.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+otros	showTINFO	Priv 1–10	Diagnóstico del temporizador de la ronda; su nombre de registro contiene mayúsculas.	inactivo	La entrada se convierte a minúsculas, pero el case contiene mayúsculas.
+jugador	silence2	Priv 1–10	Activa o desactiva tu modo de mensajes privados con respuesta automática opcional.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+jugador	skip	Priv 1–10	Vota para saltar una ronda o vídeo; exige dos jugadores, espera y sala compatible.	revisar	El aviso intermedio comprueba que no votaste después de añadir tu voto. No sirve con un jugador.
+jugador	survey3	Priv 1–10	Envía el cierre/resultado básico de la encuesta al cliente.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+jugador	survivor	Priv 1–10	Entra en una sala recomendada de Survivor.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+jugador	tag	Priv 1–10	Configura o retira el tag que aparece junto a tu nombre.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+jugador	tarea	Priv 1–10	Abre la interfaz de tareas y muestra su progreso. Alias de /task.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+jugador	tarefa	Priv 1–10	Abre la interfaz de tareas y muestra su progreso. Alias de /task.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+jugador	task	Priv 1–10	Abre la interfaz de tareas y muestra su progreso.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+jugador	the10s	Priv 1–10	Entrega el título del evento histórico The 10s.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+jugador	title	Priv 1–10	Lista tus títulos o equipa el indicado: /title [identificador].	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+jugador	titles	Priv 1–10	Recalcula los títulos obtenidos por estadísticas.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+jugador	titre	Priv 1–10	Lista tus títulos o equipa el indicado: /title [identificador]. Alias de /title.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+jugador	totem	Priv 1–10	Abre el editor de tótem; requiere al menos 500 rescates.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+jugador	tribe	Priv 1–10	Muestra información de tu tribu o de la tribu de un jugador.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+jugador	tribename	Priv 1–10	Cambia el nombre de tu tribu si tienes permiso de líder.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+jugador	tâche	Priv 1–10	Abre la interfaz de tareas y muestra su progreso. Alias de /task.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+jugador	vanilla	Priv 1–10	Entra en una sala recomendada de Vanilla.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+jugador	votekick	Priv 1–10	Pretendía abrir una votación para expulsar a un jugador.	inactivo	Retorna inmediatamente por if (true) return; la votación no se ejecuta.
+jugador	voteskip	Priv 1–10	Vota para saltar una ronda o vídeo; exige dos jugadores, espera y sala compatible. Alias de /skip.	revisar	El aviso intermedio comprueba que no votaste después de añadir tu voto. No sirve con un jugador.
+jugador	white	Priv 1–10	Alterna el efecto interno white e intenta reproducir su música.	pendiente	Depende del servicio musical externo antiguo; su disponibilidad y reproducción no se han verificado.
+jugador	wowitsnotacommand	Priv 1–10	Muestra la mascota interna con identificador 25.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+jugador	yardım	Priv 1–10	Muestra la ayuda traducida de los comandos modulares. Alias de /help.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+jugador	zadanie	Priv 1–10	Abre la interfaz de tareas y muestra su progreso. Alias de /task.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+helper	casier	Priv 2–10	Consulta el historial de sanciones de un jugador o IP.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+helper	fixlog	Priv 2–10	Relaciona sanciones con tus nombres anteriores y después muestra el registro.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+helper	hide	Priv 2–10	Alterna tu estado oculto y actualiza la representación de tu ratón.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+helper	iban	Priv 2–10	Variante de arbitraje del bloqueo de jugadores.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+helper	ibanhack	Priv 2–10	Variante de arbitraje del bloqueo por trampas.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+helper	imute	Priv 2–10	Aplica el silencio de la variante de arbitraje a uno o más jugadores.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+helper	log	Priv 2–10	Consulta registros de sanciones, opcionalmente por nombre o IP.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+helper	warn	Priv 2–10	Envía a un jugador una advertencia basada en las reglas registradas.	pendiente	Requiere jugador conectado y reglas/índice de texto en la base de advertencias.
+helper	whosync	Priv 2–10	Muestra quién sincroniza la física de tu sala.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+helper	yaptirim	Priv 2–10	Consulta el historial de sanciones de un jugador o IP. Alias de /casier.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+trial	_clear	Priv 4–10	Limpia visualmente el chat de tu sala enviando líneas vacías.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+trial	agiltest	Priv 4–10	Alterna el modo de prueba de mapas Ágil.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+trial	ban	Priv 4–10	Bloquea jugadores indicando nombres, duración y motivo.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+trial	bancafe	Priv 4–10	Bloquea la participación de los jugadores indicados en Café.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+trial	banhack	Priv 4–10	Sanciona por trampas usando la variante de bloqueo por hack.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+trial	cafelog	Priv 4–10	Consulta las últimas publicaciones de Café de un jugador.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+trial	ch	Priv 4–10; excepción: permiso de casa de tribu	Fuerza el próximo chamán de la sala; también admite permisos de casa de tribu.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+trial	chatlog	Priv 4–10	Consulta el historial de chat de un jugador.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+trial	find	Priv 4–10	Busca jugadores conectados por parte de nombre o dirección IP.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+trial	hidsm	Priv 4–10	Muestra identificadores de los registros internos del bot de la sala.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+trial	ip	Priv 4–10	Busca jugadores conectados por parte de nombre o dirección IP. Alias de /find.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+trial	join	Priv 4–10	Entra en una sala o sigue a un jugador con las reglas de moderación.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+trial	levetest	Priv 4–10	Alterna el modo de prueba de mapas Leve.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+trial	logcon	Priv 4–10	Consulta el historial SQL de conexiones de un jugador o IP.	error	La consulta usa log.login y el esquema SQL log no existe en esta instalación.
+trial	logip	Priv 4–10	Consulta el historial SQL de direcciones y conexiones.	error	La consulta usa el esquema SQL log, ausente en esta instalación.
+trial	lsc	Priv 4–10	Muestra cantidades de jugadores conectados por comunidad.	error	Falta break y continúa ejecutando /_clear; también limpia el chat.
+trial	lsi	Priv 4–10	Muestra cantidades de jugadores conectados por ubicación.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+trial	move	Priv 4–10	Traslada a los jugadores de tu sala a otra sala.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+trial	movep	Priv 4–10	Traslada grupos de jugadores seleccionados por un patrón de nombre.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+trial	mp3	Priv 4–10	Intenta reproducir un enlace musical mediante el servicio externo antiguo.	pendiente	Depende del servicio musical externo antiguo; su disponibilidad y reproducción no se han verificado.
+trial	music	Priv 4–10	Gestiona la reproducción de vídeos en la sala/casa de tribu compatible.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+trial	musique	Priv 4–10	Gestiona la reproducción de vídeos en la sala/casa de tribu compatible. Alias de /music.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+trial	mute	Priv 4–10	Silencia jugadores indicando nombres, duración y motivo.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+trial	ninja	Priv 4–10	Entra en una sala o sigue a un jugador ocultando tu presencia.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+mapcrew	np	Priv 4–10 o equipo mapcrew, funcorp; excepción: permiso de casa de tribu	Carga un mapa en la sala según permisos de moderación, Mapcrew, tribu o Funcorp.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+mapcrew	npa	Priv 4–10 o equipo mapcrew, funcorp; excepción: permiso de casa de tribu	Carga un mapa controlando su orientación: /npa mapa 0 o 1.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+mapcrew	npp	Priv 4–10 o equipo mapcrew, funcorp; excepción: permiso de casa de tribu	Programa la carga del mapa indicado para la siguiente ronda.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+trial	showips	Priv 4–10	Activa o desactiva la vigilancia de direcciones IP.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+trial	showreports	Priv 4–10	Activa o desactiva la recepción de reportes de jugadores.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+trial	tengri	Priv 4–10	Activa la reproducción/prueba interna Tengri en tu sala privada compatible.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+trial	time	Priv 4–10	Cambia el tiempo restante de la ronda: /time segundos.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+trial	velocity	Priv 4–10	Activa la vigilancia de velocidad de los jugadores indicados.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+trial	watch_pw	Priv 4–10	Activa o desactiva la vigilancia de contraseñas de sala.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+trial	watchips	Priv 4–10	Activa o desactiva la vigilancia de direcciones IP. Alias de /showips.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+trial	watertest	Priv 4–10	Alterna el modo de prueba de agua oculta.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+mod	allchat	Priv 5–10	Activa durante diez minutos la observación de chat entre salas.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+mod	allping	Priv 5–10	Activa durante diez minutos la observación de ping de los jugadores indicados.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+mod	banchat	Priv 5–10	Bloquea el chat de un jugador en una comunidad.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+mod	cc	Priv 5–10	Cambia la comunidad/idioma de un jugador y lo traslada: /cc nombre comunidad.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+mod	closeroom	Priv 5–10	Cierra una sala y traslada a sus jugadores a Village.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+mod	deleterecords	Priv 5–10	Elimina todos los récords asociados a un jugador: /deleterecords nombre.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+mod	forceskip	Priv 5–10	Salta el vídeo actual de una sala de música.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+funcorp	funor	Priv 5–10 o equipo funcorp	Alterna el comportamiento original de Funcorp para tu conexión.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+mod	ipban	Priv 5–10	Bloquea IP o conexiones de los jugadores indicados; algunas variantes exigen priv 9.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+mod	kick	Priv 5–10	Desconecta las conexiones de la IP del jugador indicado.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+mod	logpacket	Priv 5–10	Activa durante un minuto la observación de paquetes de los jugadores de la sala.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+mod	ls	Priv 5–10	Lista salas conectadas y su número de jugadores; admite filtro por nombre.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+mapcrew	lsperm	Priv 5–10 o equipo mapcrew	Lista mapas con una categoría/permiso concreto.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+mod	lsroom	Priv 5–10	Lista jugadores, IP y estado de una sala concreta.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+mod	lstaff	Priv 5–10	Lista el personal conectado, agrupado por comunidad y rango.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+mod	muteips	Priv 5–10	Añade una dirección o identificador a la lista de IP silenciadas.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+mod	re	Priv 5–10	Revive en su sala a un jugador conectado.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+funcorp	roomlimit	Priv 5–10 o equipo funcorp	Cambia la capacidad máxima de una sala no oficial.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+mod	save	Priv 5–10	Recarga el catálogo y solicita guardar a todos los jugadores conectados.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+coadmin	an	Priv 9–10	Envía un anuncio global en pantalla.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+coadmin	bantribe	Priv 9–10	Sanciona la tribu del jugador indicado.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+coadmin	smc	Priv 9–10	Envía un anuncio a tu comunidad.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+coadmin	topsecret	Priv 9–10	Alterna tu modo de personal secreto.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+coadmin	unbanip	Priv 9–10	Retira el bloqueo de una dirección IP y sus cachés.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+admin	carpan	Priv 10 exacto	Cambia el multiplicador global de recompensas: /carpan número.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+admin	clearipban	Priv 10 exacto	Borra todos los bloqueos de IP de la base de datos.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+admin	delrecord	Priv 10 exacto	Retira récords de un jugador, opcionalmente de un mapa concreto.	revisar	Sin mapa usa updateOne: solo modifica un documento de récords, no todos. /deleterecords recorre todos.
+admin	deltag	Priv 10 exacto	Quita el tag de un jugador conectado o guardado.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+admin	deneme	Priv 10–10	Comando de ensayo con un bloque vacío; no realiza ninguna acción.	inactivo	El único bloque de acción está vacío.
+admin	ems	Priv 10 exacto	Envía el anuncio global de comienzo de evento, con minutos opcionales.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+admin	enableevent	Priv 10 exacto	Activa o desactiva la rotación del primer sistema de eventos.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+admin	enableevent2	Priv 10 exacto	Activa o desactiva el segundo sistema de eventos.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+fashion	fashion	Priv 10 exacto o equipo fashion	Consulta, añade o retira looks de Fashion: /fashion show, add o del.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+funcorp	fca	Priv 10 exacto o equipo funcorp	Anuncia la sala Funcorp a los jugadores de su comunidad.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+funcorp	fcr	Priv 10 exacto o equipo funcorp	Activa o desactiva Funcorp en la sala; al activarlo deshabilita las estadísticas.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+funcorp	fms	Priv 10 exacto o equipo funcorp	Envía un mensaje especial a los jugadores de la sala Funcorp.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+admin	force_event	Priv 10 exacto	Solicita el evento especial para la próxima ronda de la sala.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+admin	ilerle	Priv 10 exacto	Añade progreso a una tarea: /ilerle identificador cantidad.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+admin	isbot	Priv 10 exacto	Alterna el bot interno de la sala y muestra su estado.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+funcorp	module	Priv 10 exacto o equipo funcorp	Carga o detiene un módulo/evento Lua: /module nombre o /module stop.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+admin	moveip	Priv 10 exacto	Cambia de comunidad a los jugadores de un país indicado.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+mapcrew	p<permiso>	Priv 10 exacto o equipo mapcrew	Cambia el permiso/categoría del mapa actual; exige administrador o Mapcrew.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+admin	survey	Priv 10–10	Muestra la encuesta administrativa que ya tengas cargada.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+admin	survey2	Priv 10–10	Muestra la encuesta cargada conservando su identificador.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+admin	survey_prize	Priv 10–10	Reparte un premio a quienes respondieron correctamente a la encuesta cargada.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.
+admin	xp	Priv 10 exacto	Concede experiencia mediante los parámetros internos de giveExp.	pendiente	Implementado y revisado en código; no ejecutado en una partida de esta versión.

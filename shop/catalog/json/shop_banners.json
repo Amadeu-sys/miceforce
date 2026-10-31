@@ -1,0 +1,47 @@
+{
+  "1": {
+    "cheese_price": 0,
+    "strawberry_price": 0,
+    "is_new": false
+  },
+  "2": {
+    "cheese_price": 1500,
+    "strawberry_price": 0,
+    "is_new": false
+  },
+  "3": {
+    "cheese_price": 1500,
+    "strawberry_price": 0,
+    "is_new": false
+  },
+  "4": {
+    "cheese_price": 1500,
+    "strawberry_price": 0,
+    "is_new": false
+  },
+  "5": {
+    "cheese_price": 1500,
+    "strawberry_price": 0,
+    "is_new": false
+  },
+  "6": {
+    "cheese_price": 1500,
+    "strawberry_price": 0,
+    "is_new": false
+  },
+  "7": {
+    "cheese_price": 1500,
+    "strawberry_price": 0,
+    "is_new": false
+  },
+  "8": {
+    "cheese_price": 1500,
+    "strawberry_price": 0,
+    "is_new": false
+  },
+  "9": {
+    "cheese_price": 1500,
+    "strawberry_price": 0,
+    "is_new": false
+  }
+}

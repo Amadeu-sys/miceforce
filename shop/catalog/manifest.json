@@ -1,0 +1,37 @@
+[
+  {
+    "source": "C:\\Users\\Administrator\\Desktop\\hypeforce-master\\include\\Shop.json",
+    "file": "include/Shop.json",
+    "sha256": "c5de0ea0466d2f3c7e206de06584f1e81e5d26a11db13f9864160104f89a2839"
+  },
+  {
+    "source": "C:\\Users\\Administrator\\Desktop\\hypeforce-master\\include\\ShamanShop.json",
+    "file": "include/ShamanShop.json",
+    "sha256": "cab574ccaa027743cef989541859d8a216f563f72c9a88afddae61860f85ac79"
+  },
+  {
+    "source": "C:\\Users\\Administrator\\Desktop\\hypeforce-master\\include\\ShopFullLooks.json",
+    "file": "include/ShopFullLooks.json",
+    "sha256": "e36057351e8682554e6b4ca579cff77f9462962dab4dd0304700ae11fe24c74e"
+  },
+  {
+    "source": "C:\\Users\\Administrator\\Desktop\\hypeforce-master\\include\\json\\shop_items.json",
+    "file": "include/json/shop_items.json",
+    "sha256": "2d02fea7e8bc151a706f4510c630f1ea6d883ced7fa9a92bad89628d9933e33f"
+  },
+  {
+    "source": "C:\\Users\\Administrator\\Desktop\\hypeforce-master\\include\\json\\ShamanItems.json",
+    "file": "include/json/ShamanItems.json",
+    "sha256": "5137e7b4ff8350f6cb26b3e7c09cb2e4c6ae3761e6e40c1e4b1501bcb2781871"
+  },
+  {
+    "source": "C:\\Users\\Administrator\\Desktop\\hypeforce-master\\include\\json\\shop_emojis.json",
+    "file": "include/json/shop_emojis.json",
+    "sha256": "6598c375e0a02013a324f39b96001bfe54ad75aface4b63b81a103e26ae82b6d"
+  },
+  {
+    "source": "C:\\Users\\Administrator\\Desktop\\hypeforce-master\\include\\json\\shop_badges.json",
+    "file": "include/json/shop_badges.json",
+    "sha256": "b8047561e70dc1724ea8df74249083b2f2ba5bc60efc9b1f65f5af03014ebf7f"
+  }
+]
