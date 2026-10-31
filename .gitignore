@@ -121,3 +121,5 @@ hs_err_pid*
 
 # Dependencias necesarias incluidas en el proyecto
 !/lib/*.jar
+
+!/1.948.swf
