@@ -34,6 +34,8 @@ import io.netty.handler.traffic.ChannelTrafficShapingHandler;
 import mfserver.main.MFServer;
 
 import java.io.IOException;
+import java.net.InetAddress;
+import java.net.InetSocketAddress;
 import java.util.concurrent.Executors;
 import java.util.concurrent.ThreadFactory;
 
@@ -62,12 +64,14 @@ public class NetworkManager {
         ServerBootstrap b = new ServerBootstrap();
         b.group(bossGroup, workerGroup).channel(SS)
                 .childHandler(new ClientInitializer(server));
-        ChannelFuture ft = b.bind(4747).sync();
-        b.bind(44444);
-        b.bind(5555);
-        b.bind(3724);
-        b.bind(6112);
-        b.bind(44440);
+        String host = System.getProperty("miceforce.bindAddress");
+        InetAddress address = host == null ? null : InetAddress.getByName(host);
+        ChannelFuture ft = b.bind(new InetSocketAddress(address, 4747)).sync();
+        b.bind(new InetSocketAddress(address, 44444));
+        b.bind(new InetSocketAddress(address, 5555));
+        b.bind(new InetSocketAddress(address, 3724));
+        b.bind(new InetSocketAddress(address, 6112));
+        b.bind(new InetSocketAddress(address, 44440));
         MFServer.channel = ft.channel();
     }
 
