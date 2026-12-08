@@ -100,6 +100,26 @@ public class Tribulle {
 
     }
 
+    private void sendTribeCreated(Kabile tribe, ArrayList<Rutbe> ranks) throws IOException {
+        ByteBufOutputStream out = client.getStream();
+        out.writeInt(tribe.code);
+        out.writeUTF(tribe.isim);
+        out.writeUTF(tribe.ileti);
+        out.writeInt(tribe.harita);
+        out.writeInt(client.kullanici.tribeRank);
+        out.writeShort(ranks.size());
+        for (Rutbe rank : ranks) {
+            out.writeInt(rank.code);
+            out.writeUTF(rank.name);
+            out.writeBoolean(rank.blocked);
+            out.writeInt(0);
+            out.writeByte(rank.order);
+            out.writeShort(rank.droits.size());
+            for (boolean enabled : rank.droits) out.writeBoolean(enabled);
+        }
+        client.sendTriPacket2(out.buffer(), MFServer.T_Tokens.get("ET_SignaleTribuCreee"));
+    }
+
     public void tribulle(int ID, ByteBufInputStream pbuf) throws IOException {
         // System.out.println(ID);
         final int reqID;
@@ -775,11 +795,15 @@ public class Tribulle {
                 }
             }
 
-        } else if (ID == 84) {
+        } else if (ID == 84 || ID == MFServer.T_Tokens.get("ST_CreerTribu")) {
+            boolean newTribeProtocol = ID == 84;
+            int resultPacket = newTribeProtocol ? 85 : MFServer.T_Tokens.get("ST_ResultatCreerTribu");
             String triName = pbuf.readUTF().replaceAll("\\<.*?>", "").replace("\\r", "").replace("\\t", "").trim();
 
-            if (this.client.tribe != null)
+            if (this.client.tribe != null || client.kullanici.tribeCode != 0) {
+                this.client.sendTriPacket2(new ExampleTribulle(reqID, 1, client).data(), resultPacket);
                 return;
+            }
             if (client.kullanici.banTribe > System.currentTimeMillis()) {
                 client.sendMessage("<R>You have tribe ban :mad:");
                 return;
@@ -808,7 +832,7 @@ public class Tribulle {
                                 kabile.ileti = "Welcome to Miceforce ^_^";
                                 kabile.isim = triName;
                                 kabile.insertOne();
-                                AtomicInteger ai = new AtomicInteger();
+                                ArrayList<Rutbe> ranks = new ArrayList<>(jsonArray.length());
 
                                 for (int i = 0; i < jsonArray.length(); i++) {
 
@@ -831,6 +855,7 @@ public class Tribulle {
                                     rank.blocked = blocked;
                                     rank.tribeCode = kabile.code;
                                     rank.insertOne();
+                                    ranks.add(rank);
                                     if (ord == 1) {
                                         client.kullanici.tribeRank = rank.code;
                                         client.kullanici.tribeCode = kabile.code;
@@ -840,21 +865,18 @@ public class Tribulle {
 
 
                                 }
+                                client.kullanici.marketPey -= 500;
+                                client.kullanici.updateOne("code", "marketPey");
                                 this.server.addClient2Tribe(this.client, kabile.code);
-
-
-                                this.client.kullanici.marketPey -= 500;
-
                                 this.client.sendTriPacket2(
-                                        new ExampleTribulle(reqID, 1, client).data(), 85);
-
-
-                                MFServer.executor.execute(() -> MFServer.colKabileGecmisi.insertOne(new KabileGecmisi(client.tribe.Code, 1, new Document("auteur", client.kullanici.isim).append("tribu", triName))));
-
-
+                                        new ExampleTribulle(reqID, newTribeProtocol ? 1 : 0, client).data(), resultPacket);
+                                if (!newTribeProtocol) sendTribeCreated(kabile, ranks);
+                                MFServer.executor.execute(() -> MFServer.colKabileGecmisi.insertOne(
+                                        new KabileGecmisi(kabile.code, 1,
+                                                new Document("auteur", client.kullanici.isim).append("tribu", triName))));
                             } else {
 
-                                this.client.sendTriPacket2(new ExampleTribulle(reqID, 8, client).data(), 85);
+                                this.client.sendTriPacket2(new ExampleTribulle(reqID, newTribeProtocol ? 9 : 4, client).data(), resultPacket);
                             }
                         } catch (Exception e) {
                             e.printStackTrace();
@@ -863,11 +885,11 @@ public class Tribulle {
 
 
                 } else {
-                    this.client.sendTriPacket2(new ExampleTribulle(reqID, 22, client).data(), 85);
+                    this.client.sendTriPacket2(new ExampleTribulle(reqID, newTribeProtocol ? 14 : 22, client).data(), resultPacket);
 
                 }
             } else {
-                this.client.sendTriPacket2(new ExampleTribulle(reqID, 7, client).data(), 85);
+                this.client.sendTriPacket2(new ExampleTribulle(reqID, newTribeProtocol ? 8 : 3, client).data(), resultPacket);
 
             }
 
