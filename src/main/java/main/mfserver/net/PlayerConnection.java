@@ -8204,7 +8204,7 @@ public class PlayerConnection {
             try {
                 ArrayList<String> arrayList = new ArrayList<>();
                 try (Connection connection = MFServer.DS.getConnection(); PreparedStatement statement = connection.prepareStatement(
-                        "select * from game.`log.login` where name=? order by time_stamp DESC limit 10;");) {
+                        "select * from `log`.`login` where name=? order by time_stamp DESC limit 10;");) {
                     statement.setString(1, kullanici.isim);
                     ResultSet result = statement.executeQuery();
                     while (result.next()) {
@@ -8221,7 +8221,7 @@ public class PlayerConnection {
                         continue;
                     }
                     try (Connection connection = MFServer.DS.getConnection(); PreparedStatement statement = connection.prepareStatement(
-                            "select * from game.`log.login` where name=? order by time_stamp asc limit 10;");) {
+                            "select * from `log`.`login` where name=? order by time_stamp asc limit 10;");) {
                         statement.setString(1, kul.isim);
                         ResultSet result = statement.executeQuery();
                         while (result.next()) {
