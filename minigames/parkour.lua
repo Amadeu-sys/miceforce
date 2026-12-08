@@ -8454,7 +8454,7 @@ local function initialize_parkour() -- so it uses less space after building
 	
 	  local info = room.xmlMapInfo
 	  local xml = info and info.xml
-	  local code = room.currentMap
+	  local code = tostring(room.currentMap)
 	  local smolified = info and info.author == '#Module'
 		local original_author = xml and xml:match('%s+PKAUTHOR="(.-)"%s*')
 	
