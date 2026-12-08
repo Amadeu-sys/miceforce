@@ -4,18 +4,54 @@ import java.io.*;import java.nio.charset.StandardCharsets;import java.nio.file.*
 public final class HeadEmoticons {
  public static final class Entry {public int number,id,x,y,width,height;public float scale;public String image;}
  private static final List<Entry> OPTIONS=load();
- private static List<Entry> load(){
-  try(Reader in=Files.newBufferedReader(Paths.get("data/emoticons.json"),StandardCharsets.UTF_8)){
-   List<Entry> rows=new ArrayList<Entry>();Set<Integer> ids=new HashSet<Integer>();Gson gson=new Gson();
-   for(JsonElement value:new JsonParser().parse(in).getAsJsonObject().getAsJsonArray("entries")){
-    Entry row=gson.fromJson(value,Entry.class);
-    if(row.number!=rows.size()+1||!mfserver.net.ShopCatalog.EMOJIS.has(String.valueOf(row.id))||!ids.add(row.id)||!Files.isRegularFile(Paths.get("web/images/local",row.image)))throw new IOException("Invalid head emoji catalog");rows.add(row);
-   }
-   return Collections.unmodifiableList(rows);
-  }catch(IOException e){throw new IllegalStateException("Cannot load persistent emojis",e);}
- }
- public static int count(){return OPTIONS.size();}
- public static Entry byNumber(int number){return number>=1&&number<=OPTIONS.size()?OPTIONS.get(number-1):null;}
+    private static List<Entry> load() {
+        Path images = Paths.get("web/images/local").toAbsolutePath().normalize();
+        try (Reader in = Files.newBufferedReader(Paths.get("data/emoticons.json"), StandardCharsets.UTF_8)) {
+            JsonElement catalog = new JsonParser().parse(in);
+            if (!catalog.isJsonObject()) throw new IOException("Expected an emoji catalog object");
+            JsonElement entries = catalog.getAsJsonObject().get("entries");
+            if (entries == null || !entries.isJsonArray()) throw new IOException("Missing emoji entries");
+
+            List<Entry> rows = new ArrayList<>();
+            Set<Integer> ids = new HashSet<>();
+            Gson gson = new Gson();
+            int number = 0;
+            int missingImages = 0;
+            for (JsonElement value : entries.getAsJsonArray()) {
+                ++number;
+                Entry row = gson.fromJson(value, Entry.class);
+                if (row == null || row.number != number || row.image == null || row.image.isEmpty()
+                        || !mfserver.net.ShopCatalog.EMOJIS.has(String.valueOf(row.id)) || !ids.add(row.id)) {
+                    throw new IOException("Invalid head emoji entry " + number);
+                }
+                Path image = images.resolve(row.image).normalize();
+                if (!images.equals(image.getParent())) {
+                    throw new IOException("Invalid image path for head emoji " + number);
+                }
+                if (Files.isRegularFile(image)) {
+                    rows.add(row);
+                } else {
+                    ++missingImages;
+                }
+            }
+            if (missingImages > 0) {
+                MFServer.log.warning("Head emojis unavailable: " + missingImages
+                        + " images missing from " + images);
+            }
+            return Collections.unmodifiableList(rows);
+        } catch (IOException | JsonParseException | InvalidPathException e) {
+            MFServer.log.warning("Cannot load persistent emojis: " + e.getMessage());
+            return Collections.emptyList();
+        }
+    }
+
+    public static int count() { return OPTIONS.size(); }
+
+    public static Entry byNumber(int number) {
+        for (Entry row : OPTIONS) if (row.number == number) return row;
+        return null;
+    }
+
  public static Entry byId(int id){for(Entry row:OPTIONS)if(row.id==id)return row;return null;}
  public static int imageId(int code){return Integer.MIN_VALUE+code;}
  public static ByteBuf removePacket(int code){return Unpooled.buffer().writeByte(29).writeByte(18).writeInt(imageId(code)).writeBoolean(false);}
@@ -38,16 +74,16 @@ public final class HeadEmoticons {
  public static void onStart(PlayerConnection viewer){try{syncTo(viewer);broadcast(viewer);}catch(IOException e){MFServer.log.warning(MFServer.stackTraceToString(e));}}
  public static void command(PlayerConnection player,String[] args)throws IOException{
   Entry selected=byId(player.kullanici.equippedHeadEmoji);
-  if(args.length==0){player.sendMessage("<J>Hay "+count()+" emojis. /emoticon 1–"+count()+" para elegir; /emoticon 0 para quitar; /emoticon lista para ver la numeración. <BL>Actual: "+(selected==null?"ninguno":String.valueOf(selected.number))+". La selección se guarda.");return;}
+  if(args.length==0){player.sendMessage("<J>Emojis disponibles: "+count()+". Usa /emoticon lista para ver la numeración, o /emoticon 0 para quitarlo. <BL>Actual: "+(selected==null?"ninguno":String.valueOf(selected.number))+".");return;}
   if(args.length!=1){player.sendMessage("<R>Uso: /emoticon número, /emoticon 0 o /emoticon lista.");return;}
   if(args[0].equalsIgnoreCase("lista")){
    StringBuilder message=new StringBuilder("<J>Emojis (número → ID de tienda): <N>");for(Entry row:OPTIONS)message.append(row.number).append("→").append(row.id).append("  ");player.sendMessage(message.toString());return;
   }
   int number;
   if(args[0].equalsIgnoreCase("off")||args[0].equalsIgnoreCase("quitar"))number=0;
-  else try{number=Integer.parseInt(args[0]);}catch(NumberFormatException e){player.sendMessage("<R>Elige un número de 1 a "+count()+", o 0 para quitarlo.");return;}
+  else try{number=Integer.parseInt(args[0]);}catch(NumberFormatException e){player.sendMessage("<R>Usa /emoticon lista para ver los números disponibles, o /emoticon 0 para quitarlo.");return;}
   Entry choice=byNumber(number);
-  if(number!=0&&choice==null){player.sendMessage("<R>Elige un número de 1 a "+count()+", o 0 para quitarlo.");return;}
+  if(number!=0&&choice==null){player.sendMessage("<R>Usa /emoticon lista para ver los números disponibles, o /emoticon 0 para quitarlo.");return;}
   int id=choice==null?0:choice.id;
   try{
    if(MFServer.colKullanici==null||MFServer.colKullanici.updateOne(new Document("_id",player.kullanici.code),new Document("$set",new Document("equippedHeadEmoji",id))).getMatchedCount()!=1)throw new IllegalStateException("Account not found");
